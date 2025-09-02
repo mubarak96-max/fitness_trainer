@@ -42,7 +42,7 @@ const Footer = () => {
                     {/* Company Info */}
                     <div className="col-span-1 md:col-span-2">
                         <h3 className="text-2xl font-heading font-bold text-gold-500 mb-4">
-                            FitTrainer Pro
+                            FitTrainer  Pro
                         </h3>
                         <p className="text-grey-400 mb-6 max-w-md">
                             Transform your life with personalized fitness training. Professional, certified, and dedicated to helping you achieve your fitness goals.
