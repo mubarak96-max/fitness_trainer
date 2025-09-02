@@ -30,14 +30,18 @@ const Header = () => {
     ];
 
     return (
-        <header className={`fixed w-full z-50 transition-all duration-300 ${isScrolled ? 'bg-white shadow-lg' : 'bg-transparent'
+        <header className={`fixed w-full z-50 transition-all duration-300 ${
+            isScrolled 
+                ? 'bg-white shadow-lg' 
+                : 'bg-white/10 backdrop-blur-sm shadow-sm'
             }`}>
             <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="flex justify-between items-center py-4">
                     {/* Logo */}
                     <Link href="/" className="flex items-center">
-                        <span className={`text-2xl font-heading font-bold transition-colors ${isScrolled ? 'text-gold-500' : 'text-white'
-                            }`}>
+                        <span className={`text-2xl font-heading font-bold transition-colors drop-shadow-lg ${
+                            isScrolled ? 'text-gold-500' : 'text-white'
+                            }`} style={{ textShadow: isScrolled ? 'none' : '2px 2px 4px rgba(0,0,0,0.5)' }}>
                             FitTrainer Pro
                         </span>
                     </Link>
@@ -48,12 +52,18 @@ const Header = () => {
                             <Link
                                 key={item.name}
                                 href={item.href}
-                                className={`font-body font-medium transition-colors hover:text-gold-500 ${pathname === item.href
+                                className={`font-body font-medium transition-colors hover:text-gold-500 drop-shadow-lg ${
+                                    pathname === item.href
                                         ? 'text-gold-500'
                                         : isScrolled
                                             ? 'text-grey-800'
                                             : 'text-white'
                                     }`}
+                                style={{ 
+                                    textShadow: isScrolled || pathname === item.href 
+                                        ? 'none' 
+                                        : '1px 1px 2px rgba(0,0,0,0.7)' 
+                                }}
                             >
                                 {item.name}
                             </Link>
@@ -73,8 +83,12 @@ const Header = () => {
                     <div className="md:hidden">
                         <button
                             onClick={() => setIsMenuOpen(!isMenuOpen)}
-                            className={`p-2 rounded-md transition-colors ${isScrolled ? 'text-grey-800' : 'text-white'
+                            className={`p-2 rounded-md transition-colors drop-shadow-lg ${
+                                isScrolled ? 'text-grey-800' : 'text-white'
                                 }`}
+                            style={{ 
+                                filter: isScrolled ? 'none' : 'drop-shadow(1px 1px 2px rgba(0,0,0,0.7))' 
+                            }}
                         >
                             <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 {isMenuOpen ? (

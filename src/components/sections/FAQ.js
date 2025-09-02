@@ -68,9 +68,8 @@ const FAQ = () => {
                                     <h3 className="text-lg font-semibold text-grey-800">
                                         {faq.question}
                                     </h3>
-                                    <span className={`text-gold-500 text-2xl transition-transform duration-200 ${
-                                        openIndex === index ? 'transform rotate-45' : ''
-                                    }`}>
+                                    <span className={`text-gold-500 text-2xl transition-transform duration-200 ${openIndex === index ? 'transform rotate-45' : ''
+                                        }`}>
                                         +
                                     </span>
                                 </div>

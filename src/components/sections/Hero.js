@@ -4,15 +4,15 @@ import Button from '../ui/Button';
 
 const Hero = () => {
     return (
-        <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20 md:pt-24">
             {/* Background Image */}
-            <div 
+            <div
                 className="absolute inset-0 bg-cover bg-center bg-no-repeat"
                 style={{
                     backgroundImage: `url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')`
                 }}
             ></div>
-            
+
             {/* Gradient Overlay */}
             <div className="absolute inset-0 bg-gradient-to-br from-black/70 via-black/50 to-grey-800/70"></div>
 
@@ -24,20 +24,20 @@ const Hero = () => {
             </div>
 
             {/* Content */}
-            <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-8">
                 <div className="max-w-4xl mx-auto">
                     <div className="animate-fadeInUp">
-                        <h1 className="text-4xl md:text-6xl lg:text-7xl font-heading font-bold text-white mb-6 leading-tight">
+                        <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-heading font-bold text-white mb-4 md:mb-6 leading-tight">
                             Transform Your
                             <span className="text-gold-500 block animate-pulse">Body & Life</span>
                         </h1>
 
-                        <p className="text-xl md:text-2xl text-grey-100 mb-8 max-w-3xl mx-auto leading-relaxed">
+                        <p className="text-lg sm:text-xl md:text-2xl text-grey-100 mb-6 md:mb-8 max-w-3xl mx-auto leading-relaxed px-4">
                             Achieve your fitness goals with personalized training programs designed just for you.
                             Professional guidance, proven results, lasting transformation.
                         </p>
 
-                        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
+                        <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center items-center mb-8 md:mb-12 px-4">
                             <Link href="/booking">
                                 <Button variant="primary" size="lg" className="w-full sm:w-auto transform hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-2xl">
                                     Start Your Journey
@@ -52,23 +52,23 @@ const Hero = () => {
                     </div>
 
                     {/* Enhanced Stats with Hover Effects */}
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-3xl mx-auto">
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8 max-w-3xl mx-auto px-4">
                         <div className="text-center group cursor-pointer">
-                            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 group-hover:bg-white/20 transition-all duration-300 group-hover:transform group-hover:-translate-y-2">
-                                <div className="text-3xl md:text-4xl font-bold text-gold-500 mb-2 group-hover:scale-110 transition-transform duration-300">150+</div>
-                                <div className="text-grey-300 group-hover:text-white transition-colors duration-300">Clients Transformed</div>
+                            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-4 md:p-6 group-hover:bg-white/20 transition-all duration-300 group-hover:transform group-hover:-translate-y-2">
+                                <div className="text-2xl md:text-3xl lg:text-4xl font-bold text-gold-500 mb-2 group-hover:scale-110 transition-transform duration-300">150+</div>
+                                <div className="text-sm md:text-base text-grey-300 group-hover:text-white transition-colors duration-300">Clients Transformed</div>
                             </div>
                         </div>
                         <div className="text-center group cursor-pointer">
-                            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 group-hover:bg-white/20 transition-all duration-300 group-hover:transform group-hover:-translate-y-2">
-                                <div className="text-3xl md:text-4xl font-bold text-gold-500 mb-2 group-hover:scale-110 transition-transform duration-300">5+</div>
-                                <div className="text-grey-300 group-hover:text-white transition-colors duration-300">Years Experience</div>
+                            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-4 md:p-6 group-hover:bg-white/20 transition-all duration-300 group-hover:transform group-hover:-translate-y-2">
+                                <div className="text-2xl md:text-3xl lg:text-4xl font-bold text-gold-500 mb-2 group-hover:scale-110 transition-transform duration-300">5+</div>
+                                <div className="text-sm md:text-base text-grey-300 group-hover:text-white transition-colors duration-300">Years Experience</div>
                             </div>
                         </div>
                         <div className="text-center group cursor-pointer">
-                            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 group-hover:bg-white/20 transition-all duration-300 group-hover:transform group-hover:-translate-y-2">
-                                <div className="text-3xl md:text-4xl font-bold text-gold-500 mb-2 group-hover:scale-110 transition-transform duration-300">98%</div>
-                                <div className="text-grey-300 group-hover:text-white transition-colors duration-300">Success Rate</div>
+                            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-4 md:p-6 group-hover:bg-white/20 transition-all duration-300 group-hover:transform group-hover:-translate-y-2">
+                                <div className="text-2xl md:text-3xl lg:text-4xl font-bold text-gold-500 mb-2 group-hover:scale-110 transition-transform duration-300">98%</div>
+                                <div className="text-sm md:text-base text-grey-300 group-hover:text-white transition-colors duration-300">Success Rate</div>
                             </div>
                         </div>
                     </div>
