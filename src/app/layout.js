@@ -2,6 +2,7 @@ import { Inter, Poppins } from "next/font/google";
 import "./globals.css";
 import Header from "../components/ui/Header";
 import Footer from "../components/ui/Footer";
+import WhatsAppContact from "../components/ui/WhatsAppContact";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -59,6 +60,11 @@ export const metadata = {
   verification: {
     google: 'your-google-verification-code',
   },
+  viewport: {
+    width: 'device-width',
+    initialScale: 1,
+    maximumScale: 1,
+  },
 };
 
 export default function RootLayout({ children }) {
@@ -70,6 +76,7 @@ export default function RootLayout({ children }) {
           {children}
         </main>
         <Footer />
+        <WhatsAppContact />
       </body>
     </html>
   );

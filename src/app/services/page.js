@@ -4,8 +4,8 @@ import Card from '../../components/ui/Card';
 import Button from '../../components/ui/Button';
 
 export const metadata = {
-    title: "Personal Training Services - Weight Loss, Strength Training & More | FitTrainer Pro",
-    description: "Comprehensive fitness services including personal training, group classes, nutrition coaching, and specialized programs. Find the perfect training option for your goals.",
+    title: "Personal Training Services - Professional Fitness Coaching | FitTrainer Pro",
+    description: "Comprehensive fitness services including personal training, group classes, and nutrition coaching. Professional guidance for your fitness goals.",
 };
 
 const ServicesPage = () => {

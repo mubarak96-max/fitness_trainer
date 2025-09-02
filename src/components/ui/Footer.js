@@ -50,15 +50,19 @@ const Footer = () => {
                         <div className="space-y-2">
                             <p className="flex items-center text-grey-400">
                                 <span className="mr-2">📞</span>
-                                (555) 123-4567
+                                +971 50 123 4567
                             </p>
                             <p className="flex items-center text-grey-400">
                                 <span className="mr-2">✉️</span>
-                                info@fittrainerpro.com
+                                trainer@fitdubai.ae
                             </p>
                             <p className="flex items-center text-grey-400">
                                 <span className="mr-2">📍</span>
-                                123 Fitness St, Health City, HC 12345
+                                Dubai Marina, UAE
+                            </p>
+                            <p className="flex items-center text-grey-400">
+                                <span className="mr-2">🕐</span>
+                                6 AM - 10 PM (Sat-Thu)
                             </p>
                         </div>
                     </div>
