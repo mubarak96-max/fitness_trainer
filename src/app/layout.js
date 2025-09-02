@@ -18,15 +18,15 @@ const poppins = Poppins({
 });
 
 export const metadata = {
-  title: "FitTrainer Pro - Professional Personal Training Services",
-  description: "Transform your life with personalized fitness training. Professional, certified, and dedicated to helping you achieve your fitness goals. Book your free consultation today.",
-  keywords: "personal trainer, fitness coach, weight loss, strength training, nutrition coaching, fitness transformation",
+  title: "FitTrainer Pro - Professional Personal Fitness Trainer Services",
+  description: "Transform your life with a dedicated personal fitness trainer. Professional, certified personal fitness trainer committed to helping you achieve your fitness goals. Book your free consultation today.",
+  keywords: "personal fitness trainer, personal trainer, fitness coach, weight loss, strength training, nutrition coaching, fitness transformation, Dubai personal fitness trainer",
   authors: [{ name: "FitTrainer Pro" }],
   creator: "FitTrainer Pro",
   publisher: "FitTrainer Pro",
   openGraph: {
-    title: "FitTrainer Pro - Professional Personal Training Services",
-    description: "Transform your life with personalized fitness training. Professional, certified, and dedicated to helping you achieve your fitness goals.",
+    title: "FitTrainer Pro - Professional Personal Fitness Trainer Services",
+    description: "Transform your life with a dedicated personal fitness trainer. Professional, certified personal fitness trainer committed to helping you achieve your fitness goals.",
     url: "https://fittrainerpro.com",
     siteName: "FitTrainer Pro",
     images: [
@@ -71,6 +71,28 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${inter.variable} ${poppins.variable}`}>
       <body className="font-body antialiased">
+        {/* JSON-LD LocalBusiness schema for SEO */}
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "ProfessionalService",
+          "name": "FitTrainer Pro",
+          "alternateName": "Personal Fitness Trainer",
+          "url": "https://fittrainerpro.com",
+          "logo": "https://fittrainerpro.com/images/og-image.jpg",
+          "image": ["https://fittrainerpro.com/images/og-image.jpg"],
+          "description": "Professional personal fitness trainer offering one-on-one training, nutrition coaching, and transformation programs.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Dubai",
+            "addressCountry": "AE"
+          },
+          "telephone": "+971501234567",
+          "priceRange": "$$",
+          "sameAs": [
+            "https://www.instagram.com/fittrainerpro",
+            "https://www.facebook.com/fittrainerpro"
+          ]
+        }) }} />
         <Header />
         <main className="min-h-screen">
           {children}

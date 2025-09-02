@@ -10,10 +10,10 @@ const CTA = () => {
                     {/* Main CTA Content */}
                     <div className="mb-8">
                         <h2 className="text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-white mb-6">
-                            Ready to Transform Your Life?
+                            Ready to Transform Your Life with a Personal Fitness Trainer?
                         </h2>
                         <p className="text-xl md:text-2xl text-grey-100 mb-8 max-w-3xl mx-auto">
-                            Take the first step towards your fitness goals with a free consultation.
+                            Take the first step towards your fitness goals with a free consultation from your dedicated personal fitness trainer.
                             Let's create a personalized plan that works for your lifestyle.
                         </p>
                     </div>

@@ -3,7 +3,7 @@ import React from 'react';
 
 const WhatsAppContact = () => {
     const whatsappNumber = "+971501234567"; // Dubai number
-    const whatsappMessage = "Hi! I'm interested in personal training services in Dubai. Can you please provide more information?";
+    const whatsappMessage = "Hi! I'm interested in personal fitness trainer services in Dubai. Can you please provide more information about your training programs?";
     const whatsappUrl = `https://wa.me/${whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(whatsappMessage)}`;
 
     return (
@@ -13,7 +13,7 @@ const WhatsAppContact = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center p-6 rounded-full shadow-2xl hover:shadow-3xl transition-all duration-300 group transform hover:scale-105 border-2 border-white"
-                style={{ 
+                style={{
                     backgroundColor: '#25D366',
                     color: 'white',
                     borderColor: 'rgba(255,255,255,0.3)'

@@ -6,8 +6,8 @@ import Button from '../ui/Button';
 const ServicesOverview = () => {
     const services = [
         {
-            title: 'Personal Training',
-            description: 'One-on-one sessions tailored to your specific goals, fitness level, and preferences.',
+            title: 'Personal Fitness Training',
+            description: 'One-on-one personal fitness trainer sessions tailored to your specific goals, fitness level, and preferences.',
             features: ['Customized workout plans', 'Proper form guidance', 'Flexible scheduling', 'Progress tracking'],
             icon: '💪',
             href: '/services#personal-training'

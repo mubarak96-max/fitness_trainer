@@ -5,7 +5,7 @@ const CertificationBadges = () => {
         {
             name: "NASM-CPT",
             fullName: "National Academy of Sports Medicine",
-            description: "Certified Personal Trainer",
+            description: "Certified Personal Fitness Trainer",
             icon: "🏆",
             year: "2024"
         },

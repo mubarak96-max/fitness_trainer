@@ -1,20 +1,26 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import Button from '../ui/Button';
+import LeadForm from '../ui/LeadForm';
 
 const Hero = () => {
     return (
-        <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20 md:pt-24">
-            {/* Background Image */}
-            <div
-                className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-                style={{
-                    backgroundImage: `url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')`
-                }}
-            ></div>
 
-            {/* Gradient Overlay */}
-            <div className="absolute inset-0 bg-gradient-to-br from-black/70 via-black/50 to-grey-800/70"></div>
+        <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20 md:pt-24">
+            {/* Optimized Background Image using Next/Image for better LCP */}
+            <div className="absolute inset-0 -z-10">
+                <Image
+                    src="/images/heroImg.jpg"
+                    alt="Trainer background"
+                    fill
+                    quality={75}
+                    priority
+                    sizes="(max-width: 640px) 100vw, 50vw"
+                    className="object-cover object-center"
+                />
+                <div className="absolute inset-0 bg-gradient-to-br from-black/70 via-black/50 to-grey-800/70" />
+            </div>
 
             {/* Animated Background Pattern */}
             <div className="absolute inset-0 opacity-10">
@@ -27,27 +33,30 @@ const Hero = () => {
             <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-8">
                 <div className="max-w-4xl mx-auto">
                     <div className="animate-fadeInUp">
-                        <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-heading font-bold text-white mb-4 md:mb-6 leading-tight">
-                            Transform Your
-                            <span className="text-gold-500 block animate-pulse">Body & Life</span>
+                        <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-white mb-3 md:mb-4 leading-tight">
+                            Your Personal Fitness Trainer — Results-Driven Coaching
                         </h1>
 
-                        <p className="text-lg sm:text-xl md:text-2xl text-grey-100 mb-6 md:mb-8 max-w-3xl mx-auto leading-relaxed px-4">
-                            Achieve your fitness goals with personalized training programs designed just for you.
-                            Professional guidance, proven results, lasting transformation.
+                        <p className="text-base sm:text-lg md:text-xl text-grey-100 mb-4 md:mb-6 max-w-2xl mx-auto leading-relaxed px-4">
+                            One-on-one personal fitness trainer sessions, tailored nutrition, and ongoing coaching to achieve measurable results.
                         </p>
 
-                        <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center items-center mb-8 md:mb-12 px-4">
+                        <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center items-center mb-6 md:mb-8 px-4">
                             <Link href="/booking">
                                 <Button variant="primary" size="lg" className="w-full sm:w-auto transform hover:scale-105 transition-all duration-300 shadow-xl hover:shadow-2xl">
-                                    Start Your Journey
+                                    Book Free Consultation
                                 </Button>
                             </Link>
-                            <Link href="/success-stories">
+                            <Link href="/programs">
                                 <Button variant="outline" size="lg" className="w-full sm:w-auto transform hover:scale-105 transition-all duration-300">
-                                    See Success Stories
+                                    View Programs
                                 </Button>
                             </Link>
+                        </div>
+
+                        {/* Lead capture form visible above the fold on mobile */}
+                        <div className="mt-4 md:mt-6">
+                            <LeadForm />
                         </div>
                     </div>
 

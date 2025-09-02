@@ -4,14 +4,14 @@ import Card from '../../components/ui/Card';
 import Button from '../../components/ui/Button';
 
 export const metadata = {
-    title: "About - Professional Fitness Trainer with 5+ Years Experience | FitTrainer Pro",
-    description: "Learn about my journey as a certified personal trainer. 5+ years experience, 500+ clients transformed. Discover my training philosophy and approach to fitness.",
+    title: "About - Professional Personal Fitness Trainer with 5+ Years Experience | FitTrainer Pro",
+    description: "Learn about my journey as a certified personal fitness trainer. 5+ years experience, 500+ clients transformed. Discover my personal fitness trainer philosophy and approach to fitness.",
 };
 
 const AboutPage = () => {
     const certifications = [
         {
-            title: "NASM Certified Personal Trainer",
+            title: "NASM Certified Personal Fitness Trainer",
             organization: "National Academy of Sports Medicine",
             year: "2019",
             icon: "🏆"
@@ -104,8 +104,8 @@ const AboutPage = () => {
                                 <span className="text-gold-500 block">Fitness Partner</span>
                             </h1>
                             <p className="text-xl text-grey-100 mb-8">
-                                Hi, I'm Alex Johnson, your dedicated fitness trainer with over 5 years of experience
-                                helping people transform their lives through fitness. My mission is to make fitness
+                                Hi, I'm Alex Johnson, your dedicated personal fitness trainer with over 5 years of experience
+                                helping people transform their lives through fitness. As your personal fitness trainer, my mission is to make fitness
                                 accessible, enjoyable, and sustainable for everyone.
                             </p>
                             <div className="flex flex-col sm:flex-row gap-4">
@@ -125,7 +125,7 @@ const AboutPage = () => {
                             <div className="bg-gold-500 rounded-2xl p-8 text-center">
                                 <div className="text-8xl mb-4">💪</div>
                                 <h3 className="text-2xl font-heading font-bold text-black mb-2">Alex Johnson</h3>
-                                <p className="text-black font-medium">Certified Personal Trainer</p>
+                                <p className="text-black font-medium">Certified Personal Fitness Trainer</p>
                                 <p className="text-black">NASM-CPT • Precision Nutrition L1</p>
                             </div>
                         </div>

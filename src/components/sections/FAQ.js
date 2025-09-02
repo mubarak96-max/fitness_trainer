@@ -7,8 +7,8 @@ const FAQ = () => {
 
     const faqs = [
         {
-            question: "How often should I train with a personal trainer?",
-            answer: "For optimal results, I recommend 2-3 sessions per week. This allows for proper recovery while maintaining consistent progress. We can adjust frequency based on your goals, schedule, and fitness level."
+            question: "How often should I train with a personal fitness trainer?",
+            answer: "For optimal results, I recommend 2-3 sessions per week with your personal fitness trainer. This allows for proper recovery while maintaining consistent progress. We can adjust frequency based on your goals, schedule, and fitness level."
         },
         {
             question: "What should I expect in my first session?",

@@ -7,8 +7,8 @@ import FAQ from "../components/sections/FAQ";
 import CTA from "../components/sections/CTA";
 
 export const metadata = {
-  title: "Dubai Personal Trainer - Premium Fitness Training | FitTrainer Pro",
-  description: "Elite personal training in Dubai Marina. Professional fitness coaching with proven results. Book your consultation today.",
+  title: "Dubai Personal Fitness Trainer - Premium Training | FitTrainer Pro",
+  description: "Elite personal fitness trainer in Dubai Marina. Professional fitness coaching with proven results. Transform your body with expert personal fitness trainer guidance. Book your consultation today.",
 };
 
 export default function Home() {
